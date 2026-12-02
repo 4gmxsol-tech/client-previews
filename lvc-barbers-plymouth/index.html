@@ -82,7 +82,7 @@ function r(){
  $('info').innerHTML=D['info_'+L].map(([a,b])=>`<tr><td><b>${a}</b></td><td>${b}</td></tr>`).join('');
  $('contactT').textContent=t('contactT'); $('contactP').textContent=t('contactP');
  $('contactBtns').innerHTML=(D.wa&&D.wa.startsWith('http')?`<a class="btn" href="${D.wa}" target="_blank" rel="noopener">WhatsApp</a>`:'')+(D.phone?`<a class="btn" style="background:var(--h1)" href="tel:${D.phone}">${D.phone_disp}</a>`:'')+(D.email?`<a class="btn alt" style="color:var(--ink);border-color:var(--ink)" href="mailto:${D.email}">Email</a>`:'')+(D.map?`<a class="btn alt" style="color:var(--ink);border-color:var(--ink)" href="${D.map}" target="_blank" rel="noopener">${t('mapL')}</a>`:'');
- $('foot').textContent=t('foot'); if(D.wa){$('wa').href=D.wa}else{$('wa').style.display='none'}
+ $('foot').textContent=t('foot'); if(D.wa&&D.wa.startsWith('http')){$('wa').href=D.wa}else{$('wa').style.display='none'}
 }
 $('lang').onclick=()=>{L=L==='ar'?'en':'ar';r()};
 r();
