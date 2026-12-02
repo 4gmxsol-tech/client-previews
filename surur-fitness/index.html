@@ -67,6 +67,7 @@ const $=id=>document.getElementById(id);
 function r(){
  const t=k=>D[k+'_'+L]; const html=document.documentElement;
  html.lang=L; html.dir=L==='ar'?'rtl':'ltr'; $('lang').textContent=L==='ar'?'EN':'عربي';
+ if(D.noLang){$('lang').style.display='none'}
  $('ribbon').textContent=t('ribbon'); $('logo').textContent=t('name'); document.title=D.name_en;
  $('links').innerHTML=D['nav_'+L].map(([h,x])=>`<a href="#${h}">${x}</a>`).join('');
  $('badge').textContent=t('badge'); $('h1').textContent=t('h1'); $('lead').textContent=t('lead');
