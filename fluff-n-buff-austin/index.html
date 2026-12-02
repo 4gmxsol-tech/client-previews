@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Fluff &#x27;n&#x27; Buff Dog Grooming</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Playfair+Display:wght@500;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f5fb;--ink:#241c3a;--card:#e8e1f5;--line:#d3c8ea;--accent:#6a3fb0;--h1:#34205e;--h2:#a78bd6;--btn:#fff}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:'Cairo','Poppins',sans-serif;background:var(--bg);color:var(--ink);line-height:1.7}
+html[lang=en] body{font-family:'Poppins','Cairo',sans-serif}
+h1,h2,h3{font-family:'Cairo',serif;line-height:1.25}
+html[lang=en] h1,html[lang=en] h2{font-family:'Playfair Display',serif}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1050px;margin:0 auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-weight:800;font-size:1.15rem;color:var(--accent)}
+nav .links{display:flex;gap:22px;font-size:.95rem}
+nav .links a:hover{color:var(--accent)}
+.lang{border:1px solid var(--accent);color:var(--accent);background:none;border-radius:20px;padding:4px 14px;cursor:pointer;font:inherit;font-size:.85rem}
+.hero{background:linear-gradient(135deg,var(--h1),var(--h2));color:#fff;padding:96px 0 88px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;inset:auto -80px -120px auto;width:380px;height:380px;border-radius:50%;background:rgba(255,255,255,.07)}
+.hero h1{font-size:clamp(2rem,6vw,3.4rem);max-width:700px}
+.hero p{max-width:560px;margin:16px 0 28px;opacity:.92;font-size:1.1rem}
+.badge{display:inline-block;background:rgba(255,255,255,.16);border-radius:20px;padding:4px 14px;font-size:.9rem;margin-bottom:18px}
+.btn{display:inline-block;background:var(--accent);color:var(--btn,#fff);padding:12px 26px;border-radius:30px;font-weight:600;margin-inline-end:10px;margin-bottom:8px}
+.btn.alt{background:transparent;border:1.5px solid #fff;color:#fff}
+section{padding:68px 0}
+section h2{font-size:2rem;margin-bottom:10px;color:var(--accent)}
+.sub{opacity:.75;margin-bottom:32px;max-width:620px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.card h3{font-size:1.1rem;margin-bottom:6px}
+.card .price{color:var(--accent);font-weight:800;margin-top:8px}
+.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}.gal img{width:100%;height:240px;object-fit:cover;border-radius:16px;display:block}.credit{font-size:.8rem;opacity:.65;margin-top:12px}
+.alt-bg{background:var(--card)}
+.stats{display:flex;gap:34px;flex-wrap:wrap;margin-top:8px}
+.stats b{display:block;font-size:2rem;color:var(--accent)}
+table{width:100%;border-collapse:collapse}
+td{padding:9px 0;border-bottom:1px solid var(--line)}
+footer{padding:34px 0;border-top:1px solid var(--line);font-size:.88rem;opacity:.8;text-align:center}
+.wa{position:fixed;bottom:18px;inset-inline-start:18px;background:#25D366;color:#fff;border-radius:40px;padding:12px 20px;font-weight:600;box-shadow:0 6px 20px rgba(0,0,0,.25);z-index:20}
+.ribbon{background:#111;color:#fff;text-align:center;font-size:.8rem;padding:6px}
+@media(max-width:640px){nav .links{display:none}}
+</style>
+</head>
+<body>
+<div class="ribbon" id="ribbon"></div>
+<nav><div class="wrap"><div class="logo" id="logo"></div><div class="links" id="links"></div><button class="lang" id="lang">EN</button></div></nav>
+<header class="hero"><div class="wrap"><span class="badge" id="badge"></span><h1 id="h1"></h1><p id="lead"></p><div id="ctas"></div></div></header>
+<section><div class="wrap"><h2 id="aboutT"></h2><p class="sub" id="aboutP"></p><div class="stats" id="stats"></div></div></section>
+<section class="alt-bg" id="menu"><div class="wrap"><h2 id="itemsT"></h2><p class="sub" id="itemsP"></p><div class="grid" id="items"></div></div></section>
+<section id="gallery" style="display:none"><div class="wrap"><h2 id="galT"></h2><div class="gal" id="gal"></div><p class="credit" id="galC"></p></div></section>
+<section id="hours"><div class="wrap"><h2 id="infoT"></h2><table id="info"></table></div></section>
+<section class="alt-bg" id="contact"><div class="wrap"><h2 id="contactT"></h2><p class="sub" id="contactP"></p><div id="contactBtns"></div></div></section>
+<footer><div class="wrap" id="foot"></div></footer>
+<a class="wa" id="wa" target="_blank" rel="noopener">WhatsApp</a>
+<script>
+const D={"slug": "fluff-n-buff-austin", "defl": "en", "theme": {"bg": "#f7f5fb", "ink": "#241c3a", "card": "#e8e1f5", "line": "#d3c8ea", "accent": "#6a3fb0", "h1": "#34205e", "h2": "#a78bd6", "btn": "#fff"}, "name_en": "Fluff 'n' Buff Dog Grooming", "name_ar": "Fluff 'n' Buff Dog Grooming", "ribbon_en": "Free website design preview for Fluff 'n' Buff Dog Grooming (concept, not an official site)", "ribbon_ar": "Free website design preview for Fluff 'n' Buff Dog Grooming", "nav_en": [["about", "About"], ["menu", "Services"], ["hours", "Visit"], ["contact", "Contact"]], "nav_ar": [["about", "About"], ["menu", "Services"], ["hours", "Visit"], ["contact", "Contact"]], "badge_en": "Dog grooming, Austin", "badge_ar": "Dog grooming, Austin", "h1_en": "Clean, fluffy and fresh", "h1_ar": "Clean, fluffy and fresh", "lead_en": "A complete bath package for your dog, with optional pick-up and drop-off.", "lead_ar": "A complete bath package for your dog, with optional pick-up and drop-off.", "cta1_en": "Call us", "cta1_ar": "Call us", "cta2_url": "https://www.google.com/maps/search/?api=1&query=Fluff+%E2%80%98n%E2%80%99+Buff+Dog+Grooming&query_place_id=ChIJT6hJTOvJRIYRhyca5f85RIU", "cta2_en": "Find us on Google Maps", "cta2_ar": "Find us on Google Maps", "aboutT_en": "Loved in Austin", "aboutT_ar": "Loved in Austin", "aboutP_en": "Fluff 'n' Buff is rated 4.9 on Google by more than 200 customers.", "aboutP_ar": "Fluff 'n' Buff is rated 4.9 on Google by more than 200 customers.", "stats_en": [["4.9", "Google rating"], ["214", "Google reviews"]], "stats_ar": [["4.9", "Google rating"], ["214", "Google reviews"]], "itemsT_en": "Services", "itemsT_ar": "Services", "itemsP_en": "What owners can book.", "itemsP_ar": "What owners can book.", "items_en": [["Complete bath package", "Deshedding, shampoo and conditioner, brush session, ear cleaning and blow dry.", ""], ["Add-ons", "Nail trim and flea treatment.", ""], ["Pick-up and drop-off", "Your dog is collected and returned at your convenience.", ""]], "items_ar": [["Complete bath package", "Deshedding, shampoo and conditioner, brush session, ear cleaning and blow dry.", ""], ["Add-ons", "Nail trim and flea treatment.", ""], ["Pick-up and drop-off", "Your dog is collected and returned at your convenience.", ""]], "infoT_en": "Visit us", "infoT_ar": "Visit us", "info_en": [["Location", "2715 Rogge Ln, Austin, TX 78723"], ["Email", "xaviersanchez3699@gmail.com"]], "info_ar": [["Location", "2715 Rogge Ln, Austin, TX 78723"], ["Email", "xaviersanchez3699@gmail.com"]], "contactT_en": "Get in touch", "contactT_ar": "Get in touch", "contactP_en": "Call us or send an email.", "contactP_ar": "Call us or send an email.", "mapL_en": "Open map", "mapL_ar": "Open map", "map": "https://www.google.com/maps/search/?api=1&query=Fluff+%E2%80%98n%E2%80%99+Buff+Dog+Grooming&query_place_id=ChIJT6hJTOvJRIYRhyca5f85RIU", "foot_en": "Concept preview. Details come from public listings and should be confirmed by the groomer.", "foot_ar": "Concept preview. Details come from public listings and should be confirmed by the groomer.", "phone": "", "phone_disp": "", "wa": "", "email": "xaviersanchez3699@gmail.com", "noLang": true, "hero_img": "images/hero.jpg", "gallery": ["images/g1.jpg", "images/g2.jpg", "images/g3.jpg"], "galT_en": "Gallery", "galT_ar": "Gallery", "galC_en": "Sample stock photos (Pexels) for the design preview. Your own photos would replace them.", "galC_ar": "Sample stock photos (Pexels) for the design preview. Your own photos would replace them."};
+let L=D.defl||'ar';
+const $=id=>document.getElementById(id);
+function r(){
+ const t=k=>D[k+'_'+L]; const html=document.documentElement;
+ html.lang=L; html.dir=L==='ar'?'rtl':'ltr'; $('lang').textContent=L==='ar'?'EN':'عربي';
+ if(D.noLang){$('lang').style.display='none'}
+ $('ribbon').textContent=t('ribbon'); $('logo').textContent=t('name'); document.title=D.name_en;
+ $('links').innerHTML=D['nav_'+L].map(([h,x])=>`<a href="#${h}">${x}</a>`).join('');
+ $('badge').textContent=t('badge'); $('h1').textContent=t('h1'); $('lead').textContent=t('lead');
+ $('ctas').innerHTML=`<a class="btn" href="${D.wa||('tel:'+D.phone)}" target="_blank" rel="noopener">${t('cta1')}</a>`+(D.cta2_url?`<a class="btn alt" href="${D.cta2_url}" target="_blank" rel="noopener">${t('cta2')}</a>`:'');
+ $('aboutT').textContent=t('aboutT'); $('aboutP').textContent=t('aboutP');
+ $('stats').innerHTML=D['stats_'+L].map(([n,l])=>`<div><b>${n}</b>${l}</div>`).join('');
+ $('itemsT').textContent=t('itemsT'); $('itemsP').textContent=t('itemsP');
+ $('items').innerHTML=D['items_'+L].map(([a,b,c])=>`<div class="card"><h3>${a}</h3><div>${b}</div>${c?`<div class="price">${c}</div>`:''}</div>`).join('');
+ if(D.gallery){$('gallery').style.display='block';$('galT').textContent=t('galT');$('gal').innerHTML=D.gallery.map(u=>`<img loading="lazy" alt="" src="${u}">`).join('');$('galC').textContent=t('galC');}
+ if(D.hero_img){document.querySelector('.hero').style.background=`linear-gradient(135deg,rgba(0,0,0,.72),rgba(0,0,0,.45)),url(${D.hero_img}) center/cover`;}
+ $('infoT').textContent=t('infoT');
+ $('info').innerHTML=D['info_'+L].map(([a,b])=>`<tr><td><b>${a}</b></td><td>${b}</td></tr>`).join('');
+ $('contactT').textContent=t('contactT'); $('contactP').textContent=t('contactP');
+ $('contactBtns').innerHTML=(D.wa?`<a class="btn" href="${D.wa}" target="_blank" rel="noopener">WhatsApp</a>`:'')+`<a class="btn" style="background:var(--h1)" href="tel:${D.phone}">${D.phone_disp}</a>`+(D.email?`<a class="btn alt" style="color:var(--ink);border-color:var(--ink)" href="mailto:${D.email}">Email</a>`:'')+(D.map?`<a class="btn alt" style="color:var(--ink);border-color:var(--ink)" href="${D.map}" target="_blank" rel="noopener">${t('mapL')}</a>`:'');
+ $('foot').textContent=t('foot'); if(D.wa){$('wa').href=D.wa}else{$('wa').style.display='none'}
+}
+$('lang').onclick=()=>{L=L==='ar'?'en':'ar';r()};
+r();
+</script>
+</body>
+</html>
