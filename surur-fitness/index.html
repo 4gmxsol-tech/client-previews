@@ -1,69 +1,114 @@
 <!doctype html>
-<html lang="ar" dir="rtl">
+<html lang="en" dir="ltr">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex">
+<meta name="theme-color" content="#c0392b">
 <title>Surur Fitness Center</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Playfair+Display:wght@500;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Playfair+Display:wght@500;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
 :root{--bg:#f6f6f4;--ink:#1d1d1f;--card:#e9e9e4;--line:#d6d6cd;--accent:#c0392b;--h1:#17191c;--h2:#6b7078;--btn:#fff}
 *{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:'Cairo','Poppins',sans-serif;background:var(--bg);color:var(--ink);line-height:1.7}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{font-family:'Cairo','Poppins',sans-serif;background:var(--bg);color:var(--ink);line-height:1.7;padding-bottom:78px}
 html[lang=en] body{font-family:'Poppins','Cairo',sans-serif}
-h1,h2,h3{font-family:'Cairo',serif;line-height:1.25}
+h1,h2,h3{font-family:'Cairo',serif;line-height:1.2;letter-spacing:-.01em}
 html[lang=en] h1,html[lang=en] h2{font-family:'Playfair Display',serif}
 a{color:inherit;text-decoration:none}
-.wrap{max-width:1050px;margin:0 auto;padding:0 20px}
-nav{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--line);backdrop-filter:blur(6px)}
-nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
-.logo{font-weight:800;font-size:1.15rem;color:var(--accent)}
-nav .links{display:flex;gap:22px;font-size:.95rem}
-nav .links a:hover{color:var(--accent)}
-.lang{border:1px solid var(--accent);color:var(--accent);background:none;border-radius:20px;padding:4px 14px;cursor:pointer;font:inherit;font-size:.85rem}
-.hero{background:linear-gradient(135deg,var(--h1),var(--h2));color:#fff;padding:96px 0 88px;position:relative;overflow:hidden}
-.hero:after{content:"";position:absolute;inset:auto -80px -120px auto;width:380px;height:380px;border-radius:50%;background:rgba(255,255,255,.07)}
-.hero h1{font-size:clamp(2rem,6vw,3.4rem);max-width:700px}
-.hero p{max-width:560px;margin:16px 0 28px;opacity:.92;font-size:1.1rem}
-.badge{display:inline-block;background:rgba(255,255,255,.16);border-radius:20px;padding:4px 14px;font-size:.9rem;margin-bottom:18px}
-.btn{display:inline-block;background:var(--accent);color:var(--btn,#fff);padding:12px 26px;border-radius:30px;font-weight:600;margin-inline-end:10px;margin-bottom:8px}
-.btn.alt{background:transparent;border:1.5px solid #fff;color:#fff}
-section{padding:68px 0}
-section h2{font-size:2rem;margin-bottom:10px;color:var(--accent)}
-.sub{opacity:.75;margin-bottom:32px;max-width:620px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
-.card h3{font-size:1.1rem;margin-bottom:6px}
-.card .price{color:var(--accent);font-weight:800;margin-top:8px}
-.gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}.gal img{width:100%;height:240px;object-fit:cover;border-radius:16px;display:block}.credit{font-size:.8rem;opacity:.65;margin-top:12px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+.ribbon{background:#111;color:#fff;text-align:center;font-size:.78rem;padding:7px 12px;letter-spacing:.01em}
+nav{position:sticky;top:0;z-index:30;background:color-mix(in srgb,var(--bg) 88%,transparent);border-bottom:1px solid var(--line);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:14px}
+.logo{font-weight:800;font-size:1.12rem;color:var(--accent);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+nav .links{display:flex;gap:24px;font-size:.93rem;font-weight:500}
+nav .links a{padding:4px 0;border-bottom:2px solid transparent}
+nav .links a:hover{color:var(--accent);border-color:var(--accent)}
+.lang{border:1px solid var(--accent);color:var(--accent);background:none;border-radius:20px;padding:4px 14px;cursor:pointer;font:inherit;font-size:.82rem}
+.hero{position:relative;color:#fff;padding:110px 0 120px;background-size:cover;background-position:center;overflow:hidden;isolation:isolate}
+.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(0,0,0,.28) 0%,rgba(0,0,0,.55) 55%,rgba(0,0,0,.78) 100%)}
+.hero:after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(circle at 18% 12%,color-mix(in srgb,var(--accent) 40%,transparent),transparent 55%);mix-blend-mode:soft-light}
+.badge{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.28);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border-radius:30px;padding:5px 16px;font-size:.86rem;margin-bottom:20px;font-weight:500}
+.hero h1{font-size:clamp(2.2rem,7vw,3.9rem);max-width:720px;text-shadow:0 2px 24px rgba(0,0,0,.35)}
+.hero p.lead{max-width:540px;margin:18px 0 26px;font-size:1.1rem;opacity:.94}
+.pill{display:inline-flex;align-items:center;gap:8px;background:#fff;color:#222;border-radius:30px;padding:6px 16px;font-weight:600;font-size:.9rem;margin-bottom:26px;box-shadow:0 8px 24px rgba(0,0,0,.22)}
+.pill i{color:#f5a623;font-style:normal;letter-spacing:1px}
+.btn{display:inline-block;background:var(--accent);color:var(--btn,#fff);padding:13px 28px;border-radius:32px;font-weight:600;margin-inline-end:10px;margin-bottom:10px;box-shadow:0 8px 22px rgba(0,0,0,.18);transition:transform .2s,box-shadow .2s}
+.btn:hover{transform:translateY(-2px);box-shadow:0 12px 26px rgba(0,0,0,.24)}
+.btn.alt{background:rgba(255,255,255,.08);border:1.5px solid rgba(255,255,255,.85);color:#fff;box-shadow:none;backdrop-filter:blur(4px)}
+section{padding:78px 0}
+section h2{font-size:clamp(1.7rem,4.5vw,2.3rem);margin-bottom:12px;color:var(--accent)}
+.kicker{display:block;font-size:.78rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--h2);margin-bottom:8px}
+.sub{opacity:.78;margin-bottom:34px;max-width:620px;font-size:1.04rem}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:16px;margin-top:-62px;position:relative;z-index:5}
+.stat{background:var(--bg);border:1px solid var(--line);border-radius:20px;padding:22px 24px;box-shadow:0 18px 40px rgba(0,0,0,.10);text-align:start}
+.stat b{display:block;font-family:'Playfair Display',serif;font-size:2.3rem;line-height:1.1;color:var(--accent)}
+.stat span{font-size:.9rem;opacity:.75}
+.about{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
+.about img{width:100%;height:100%;max-height:430px;object-fit:cover;border-radius:24px;box-shadow:0 24px 50px rgba(0,0,0,.18)}
 .alt-bg{background:var(--card)}
-.stats{display:flex;gap:34px;flex-wrap:wrap;margin-top:8px}
-.stats b{display:block;font-size:2rem;color:var(--accent)}
-table{width:100%;border-collapse:collapse}
-td{padding:9px 0;border-bottom:1px solid var(--line)}
-footer{padding:34px 0;border-top:1px solid var(--line);font-size:.88rem;opacity:.8;text-align:center}
-.wa{position:fixed;bottom:18px;inset-inline-start:18px;background:#25D366;color:#fff;border-radius:40px;padding:12px 20px;font-weight:600;box-shadow:0 6px 20px rgba(0,0,0,.25);z-index:20}
-.ribbon{background:#111;color:#fff;text-align:center;font-size:.8rem;padding:6px}
-@media(max-width:640px){nav .links{display:none}}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{position:relative;background:var(--bg);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:18px;padding:26px 24px 24px;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 18px 36px rgba(0,0,0,.10)}
+.card .num{width:34px;height:34px;border-radius:50%;background:var(--accent);color:var(--btn,#fff);display:grid;place-items:center;font-weight:700;font-size:.9rem;margin-bottom:14px}
+.card h3{font-size:1.14rem;margin-bottom:6px}
+.card .price{color:var(--accent);font-weight:800;margin-top:8px}
+.gal{display:grid;grid-template-columns:repeat(3,1fr);grid-auto-rows:210px;gap:14px}
+.gal figure{overflow:hidden;border-radius:20px;background:var(--card)}
+.gal figure:first-child{grid-column:span 2;grid-row:span 2}
+.gal img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s}
+.gal figure:hover img{transform:scale(1.05)}
+.credit{font-size:.8rem;opacity:.65;margin-top:14px}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;margin-bottom:6px}
+.irow{display:flex;gap:14px;align-items:flex-start;background:var(--card);border-radius:16px;padding:18px 20px}
+.irow svg{flex:none;width:22px;height:22px;stroke:var(--accent);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;margin-top:3px}
+.irow b{display:block;font-size:.8rem;letter-spacing:.08em;text-transform:uppercase;opacity:.65;font-weight:600}
+.irow span{word-break:break-word}
+.cta{background:linear-gradient(135deg,var(--h1),color-mix(in srgb,var(--h1) 60%,var(--accent)));color:#fff;text-align:center;border-radius:28px;padding:54px 24px}
+.cta h2{color:#fff}
+.cta .sub{margin-inline:auto;opacity:.9}
+.cta .btn.alt{border-color:#fff}
+footer{padding:34px 0 20px;border-top:1px solid var(--line);font-size:.86rem;opacity:.8;text-align:center}
+.wa{position:fixed;bottom:84px;inset-inline-start:16px;background:#25D366;color:#fff;border-radius:40px;padding:11px 18px;font-weight:600;box-shadow:0 6px 20px rgba(0,0,0,.25);z-index:40;font-size:.9rem}
+.bar{position:fixed;left:0;right:0;bottom:0;z-index:35;display:flex;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-top:1px solid var(--line)}
+.bar a{flex:1;text-align:center;padding:12px 8px;border-radius:30px;font-weight:600;font-size:.95rem;background:var(--accent);color:var(--btn,#fff)}
+.bar a.o{background:transparent;border:1.5px solid var(--accent);color:var(--accent)}
+@media(min-width:900px){.bar{display:none}body{padding-bottom:0}.wa{bottom:20px}}
+@media(max-width:760px){
+ nav .links{display:none}
+ .hero{padding:76px 0 104px}
+ section{padding:58px 0}
+ .about{grid-template-columns:1fr;gap:26px}
+ .about img{max-height:300px}
+ .gal{grid-template-columns:1fr 1fr;grid-auto-rows:150px}
+ .gal figure:first-child{grid-column:span 2;grid-row:span 2}
+ .stats{margin-top:-52px}
+ .stat{padding:18px 18px}
+ .stat b{font-size:1.9rem}
+}
 </style>
 </head>
 <body>
 <div class="ribbon" id="ribbon"></div>
 <nav><div class="wrap"><div class="logo" id="logo"></div><div class="links" id="links"></div><button class="lang" id="lang">EN</button></div></nav>
-<header class="hero"><div class="wrap"><span class="badge" id="badge"></span><h1 id="h1"></h1><p id="lead"></p><div id="ctas"></div></div></header>
-<section><div class="wrap"><h2 id="aboutT"></h2><p class="sub" id="aboutP"></p><div class="stats" id="stats"></div></div></section>
+<header class="hero" id="hero"><div class="wrap"><span class="badge" id="badge"></span><h1 id="h1"></h1><p class="lead" id="lead"></p><div class="pill" id="pill"></div><div id="ctas"></div></div></header>
+<div class="wrap"><div class="stats" id="stats"></div></div>
+<section id="about"><div class="wrap"><div class="about" id="aboutBox"><div><span class="kicker" id="kick"></span><h2 id="aboutT"></h2><p class="sub" id="aboutP" style="margin-bottom:0"></p></div><div id="aboutImg"></div></div></div></section>
 <section class="alt-bg" id="menu"><div class="wrap"><h2 id="itemsT"></h2><p class="sub" id="itemsP"></p><div class="grid" id="items"></div></div></section>
 <section id="gallery" style="display:none"><div class="wrap"><h2 id="galT"></h2><div class="gal" id="gal"></div><p class="credit" id="galC"></p></div></section>
-<section id="hours"><div class="wrap"><h2 id="infoT"></h2><table id="info"></table></div></section>
-<section class="alt-bg" id="contact"><div class="wrap"><h2 id="contactT"></h2><p class="sub" id="contactP"></p><div id="contactBtns"></div></div></section>
+<section class="alt-bg" id="hours"><div class="wrap"><h2 id="infoT"></h2><div class="info" id="info"></div></div></section>
+<section id="contact"><div class="wrap"><div class="cta"><h2 id="contactT"></h2><p class="sub" id="contactP"></p><div id="contactBtns"></div></div></div></section>
 <footer><div class="wrap" id="foot"></div></footer>
 <a class="wa" id="wa" target="_blank" rel="noopener">WhatsApp</a>
+<div class="bar" id="bar"></div>
 <script>
-const D={"slug": "surur-fitness", "defl": "en", "theme": {"bg": "#f6f6f4", "ink": "#1d1d1f", "card": "#e9e9e4", "line": "#d6d6cd", "accent": "#c0392b", "h1": "#17191c", "h2": "#6b7078", "btn": "#fff"}, "name_en": "Surur Fitness Center", "name_ar": "مركز سرور للياقة", "ribbon_en": "Free website design preview for Surur Fitness Center (concept, not an official site)", "ribbon_ar": "معاينة تصميم موقع مجانية لـمركز سرور للياقة (نموذج مبدئي)", "nav_en": [["about", "About"], ["menu", "Services"], ["hours", "Visit"], ["contact", "Contact"]], "nav_ar": [["about", "عنّا"], ["menu", "الخدمات"], ["hours", "زيارتنا"], ["contact", "تواصل"]], "badge_en": "Gym, ladies only & unisex", "badge_ar": "نادي رياضي للسيدات ومختلط", "h1_en": "Train on your schedule", "h1_ar": "تمرّن في الوقت الذي يناسبك", "lead_en": "A ladies-only and unisex gym in Al Danah, Abu Dhabi, open late into the night.", "lead_ar": "نادي للسيدات ومختلط في الدانة بأبوظبي، مفتوح حتى ساعات متأخرة من الليل.", "cta1_en": "Call us", "cta1_ar": "اتصل بنا", "cta2_url": "https://www.google.com/maps/search/?api=1&query=Surur+Fitness+Center+%28GYM%29+Ladies+only+%26+Unisex+gym.&query_place_id=ChIJ3S_OjVVnXj4RntXZPo3rUhg", "cta2_en": "Find us on Google Maps", "cta2_ar": "الموقع على الخريطة", "aboutT_en": "Loved in Abu Dhabi", "aboutT_ar": "محبوب في أبوظبي", "aboutP_en": "Surur Fitness Center is rated 4.8 on Google by more than 900 members and visitors.", "aboutP_ar": "مركز سرور للياقة تقييمه 4.8 على جوجل من أكثر من 900 عضو وزائر.", "stats_en": [["4.8", "Google rating"], ["924", "Google reviews"]], "stats_ar": [["4.8", "تقييم جوجل"], ["924", "مراجعة على جوجل"]], "itemsT_en": "Services", "itemsT_ar": "الخدمات", "itemsP_en": "What you can expect.", "itemsP_ar": "ما يمكنك توقعه.", "items_en": [["Ladies-only gym", "A dedicated space for women.", ""], ["Unisex gym", "Open to everyone.", ""], ["Late hours", "Open until 2:30 AM.", ""]], "items_ar": [["نادي للسيدات فقط", "مساحة مخصصة للنساء.", ""], ["نادي مختلط", "مفتوح للجميع.", ""], ["ساعات متأخرة", "مفتوح حتى 2:30 صباحاً.", ""]], "infoT_en": "Visit us", "infoT_ar": "زيارتنا", "info_en": [["Hours", "Mon to Thu & Sat 7 AM to 2:30 AM, Fri 2:30 PM to 2:30 AM, Sun 9 AM to 2:30 AM"], ["Location", "41 Al Ghats St, Al Danah, Abu Dhabi"], ["Phone", "+971 2 627 2704"], ["Email", "sururfitnesscenter@hotmail.com"]], "info_ar": [["الدوام", "الإثنين إلى الخميس والسبت 7 ص حتى 2:30 ص، الجمعة 2:30 م حتى 2:30 ص، الأحد 9 ص حتى 2:30 ص"], ["الموقع", "41 شارع الغطس، الدانة، أبوظبي"], ["الهاتف", "+971 2 627 2704"], ["البريد", "sururfitnesscenter@hotmail.com"]], "contactT_en": "Get in touch", "contactT_ar": "تواصل معنا", "contactP_en": "Call us or send an email.", "contactP_ar": "اتصل بنا أو راسلنا بالبريد.", "mapL_en": "Open map", "mapL_ar": "افتح الخريطة", "map": "https://www.google.com/maps/search/?api=1&query=Surur+Fitness+Center+%28GYM%29+Ladies+only+%26+Unisex+gym.&query_place_id=ChIJ3S_OjVVnXj4RntXZPo3rUhg", "foot_en": "Concept preview. Details come from public listings and should be confirmed by the gym.", "foot_ar": "نموذج مبدئي. التفاصيل من قوائم عامة وتحتاج تأكيد من النادي.", "phone": "+97126272704", "phone_disp": "+971 2 627 2704", "wa": "", "email": "sururfitnesscenter@hotmail.com", "hero_img": "images/hero.jpg", "gallery": ["images/g1.jpg", "images/g2.jpg", "images/g3.jpg"], "galT_en": "Gallery", "galT_ar": "معرض الصور", "galC_en": "Sample stock photos (Pexels) for the design preview. Your own photos would replace them.", "galC_ar": "صور تجريبية من Pexels للمعاينة. صور النادي الخاصة تحل محلها."};
+const D={"slug": "surur-fitness", "defl": "en", "theme": {"bg": "#f6f6f4", "ink": "#1d1d1f", "card": "#e9e9e4", "line": "#d6d6cd", "accent": "#c0392b", "h1": "#17191c", "h2": "#6b7078", "btn": "#fff"}, "name_en": "Surur Fitness Center", "name_ar": "مركز سرور للياقة", "ribbon_en": "Free website design preview for Surur Fitness Center (concept, not an official site)", "ribbon_ar": "معاينة تصميم موقع مجانية لـمركز سرور للياقة (نموذج مبدئي)", "nav_en": [["about", "About"], ["menu", "Services"], ["hours", "Visit"], ["contact", "Contact"]], "nav_ar": [["about", "عنّا"], ["menu", "الخدمات"], ["hours", "زيارتنا"], ["contact", "تواصل"]], "badge_en": "Gym, ladies only & unisex", "badge_ar": "نادي رياضي للسيدات ومختلط", "h1_en": "Train on your schedule", "h1_ar": "تمرّن في الوقت الذي يناسبك", "lead_en": "A ladies-only and unisex gym in Al Danah, Abu Dhabi, open late into the night.", "lead_ar": "نادي للسيدات ومختلط في الدانة بأبوظبي، مفتوح حتى ساعات متأخرة من الليل.", "cta1_en": "Call us", "cta1_ar": "اتصل بنا", "cta2_url": "https://www.google.com/maps/search/?api=1&query=Surur+Fitness+Center+%28GYM%29+Ladies+only+%26+Unisex+gym.&query_place_id=ChIJ3S_OjVVnXj4RntXZPo3rUhg", "cta2_en": "Find us on Google Maps", "cta2_ar": "الموقع على الخريطة", "aboutT_en": "Loved in Abu Dhabi", "aboutT_ar": "محبوب في أبوظبي", "aboutP_en": "Surur Fitness Center is rated 4.8 on Google by more than 900 members and visitors.", "aboutP_ar": "مركز سرور للياقة تقييمه 4.8 على جوجل من أكثر من 900 عضو وزائر.", "stats_en": [["4.8", "Google rating"], ["924", "Google reviews"]], "stats_ar": [["4.8", "تقييم جوجل"], ["924", "مراجعة على جوجل"]], "itemsT_en": "Services", "itemsT_ar": "الخدمات", "itemsP_en": "What you can expect.", "itemsP_ar": "ما يمكنك توقعه.", "items_en": [["Ladies-only gym", "A dedicated space for women.", ""], ["Unisex gym", "Open to everyone.", ""], ["Late hours", "Open until 2:30 AM.", ""]], "items_ar": [["نادي للسيدات فقط", "مساحة مخصصة للنساء.", ""], ["نادي مختلط", "مفتوح للجميع.", ""], ["ساعات متأخرة", "مفتوح حتى 2:30 صباحاً.", ""]], "infoT_en": "Visit us", "infoT_ar": "زيارتنا", "info_en": [["Hours", "Mon to Thu & Sat 7 AM to 2:30 AM, Fri 2:30 PM to 2:30 AM, Sun 9 AM to 2:30 AM"], ["Location", "41 Al Ghats St, Al Danah, Abu Dhabi"], ["Phone", "+971 2 627 2704"], ["Email", "sururfitnesscenter@hotmail.com"]], "info_ar": [["الدوام", "الإثنين إلى الخميس والسبت 7 ص حتى 2:30 ص، الجمعة 2:30 م حتى 2:30 ص، الأحد 9 ص حتى 2:30 ص"], ["الموقع", "41 شارع الغطس، الدانة، أبوظبي"], ["الهاتف", "+971 2 627 2704"], ["البريد", "sururfitnesscenter@hotmail.com"]], "contactT_en": "Get in touch", "contactT_ar": "تواصل معنا", "contactP_en": "Call us or send an email.", "contactP_ar": "اتصل بنا أو راسلنا بالبريد.", "mapL_en": "Open map", "mapL_ar": "افتح الخريطة", "map": "https://www.google.com/maps/search/?api=1&query=Surur+Fitness+Center+%28GYM%29+Ladies+only+%26+Unisex+gym.&query_place_id=ChIJ3S_OjVVnXj4RntXZPo3rUhg", "foot_en": "Concept preview. Details come from public listings and should be confirmed by the gym.", "foot_ar": "نموذج مبدئي. التفاصيل من قوائم عامة وتحتاج تأكيد من النادي.", "phone": "+97126272704", "phone_disp": "+971 2 627 2704", "wa": "", "email": "sururfitnesscenter@hotmail.com", "hero_img": "images/hero.jpg", "gallery": ["images/g1.jpg", "images/g2.jpg", "images/g3.jpg"], "galT_en": "Gallery", "galT_ar": "معرض الصور", "galC_en": "Sample stock photos (Pexels) for the design preview. Your own photos would replace them.", "galC_ar": "صور تجريبية من Pexels لمعاينة التصميم. صورك الحقيقية ستحلّ محلها."};
 let L=D.defl||'ar';
 const $=id=>document.getElementById(id);
+const IC={pin:'<svg viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg>',phone:'<svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg>',mail:'<svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg>',clock:'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',dot:'<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/></svg>'};
+const icon=l=>{l=(l||'').toLowerCase();return /loc|addr|area|map|موقع|عنوان|منطقة/.test(l)?IC.pin:/phone|tel|call|هاتف|جوال/.test(l)?IC.phone:/mail|بريد/.test(l)?IC.mail:/hour|open|time|ساعات|دوام/.test(l)?IC.clock:IC.dot};
 function r(){
  const t=k=>D[k+'_'+L]; const html=document.documentElement;
  html.lang=L; html.dir=L==='ar'?'rtl':'ltr'; $('lang').textContent=L==='ar'?'EN':'عربي';
@@ -71,18 +116,28 @@ function r(){
  $('ribbon').textContent=t('ribbon'); $('logo').textContent=t('name'); document.title=D.name_en;
  $('links').innerHTML=D['nav_'+L].map(([h,x])=>`<a href="#${h}">${x}</a>`).join('');
  $('badge').textContent=t('badge'); $('h1').textContent=t('h1'); $('lead').textContent=t('lead');
- $('ctas').innerHTML=`<a class="btn" href="${D.wa||('tel:'+D.phone)}" target="_blank" rel="noopener">${t('cta1')}</a>`+(D.cta2_url?`<a class="btn alt" href="${D.cta2_url}" target="_blank" rel="noopener">${t('cta2')}</a>`:'');
+ const st=D['stats_'+L]||[]; const first=st[0];
+ $('pill').innerHTML=first&&!isNaN(parseFloat(first[0]))?`<i>★★★★★</i> ${first[0]} ${st[1]?`· ${st[1][0]} ${st[1][1]}`:''}`:'';
+ $('pill').style.display=$('pill').innerHTML?'inline-flex':'none';
+ const cta1=D.phone||D.wa||(D.email?'mailto:'+D.email:'#');
+ $('ctas').innerHTML=`<a class="btn" href="${D.wa||(D.phone?('tel:'+D.phone):'mailto:'+D.email)}" target="_blank" rel="noopener">${t('cta1')}</a>`+(D.cta2_url?`<a class="btn alt" href="${D.cta2_url}" target="_blank" rel="noopener">${t('cta2')}</a>`:'');
+ $('stats').innerHTML=st.map(([n,l])=>`<div class="stat"><b>${n}</b><span>${l}</span></div>`).join('');
+ $('kick').textContent=D.badge_en&&L==='en'?D.badge_en:(t('badge')||'');
  $('aboutT').textContent=t('aboutT'); $('aboutP').textContent=t('aboutP');
- $('stats').innerHTML=D['stats_'+L].map(([n,l])=>`<div><b>${n}</b>${l}</div>`).join('');
+ const g=D.gallery||[];
+ if(g.length){$('aboutImg').innerHTML=`<img loading="lazy" alt="" src="${g[g.length>1?1:0]}">`}else{$('aboutBox').style.gridTemplateColumns='1fr'}
  $('itemsT').textContent=t('itemsT'); $('itemsP').textContent=t('itemsP');
- $('items').innerHTML=D['items_'+L].map(([a,b,c])=>`<div class="card"><h3>${a}</h3><div>${b}</div>${c?`<div class="price">${c}</div>`:''}</div>`).join('');
- if(D.gallery){$('gallery').style.display='block';$('galT').textContent=t('galT');$('gal').innerHTML=D.gallery.map(u=>`<img loading="lazy" alt="" src="${u}">`).join('');$('galC').textContent=t('galC');}
- if(D.hero_img){document.querySelector('.hero').style.background=`linear-gradient(135deg,rgba(0,0,0,.72),rgba(0,0,0,.45)),url(${D.hero_img}) center/cover`;}
+ $('items').innerHTML=D['items_'+L].map(([a,b,c],i)=>`<div class="card"><div class="num">${i+1}</div><h3>${a}</h3><div>${b}</div>${c?`<div class="price">${c}</div>`:''}</div>`).join('');
+ if(g.length){$('gallery').style.display='block';$('galT').textContent=t('galT');$('gal').innerHTML=g.map(u=>`<figure><img loading="lazy" alt="" src="${u}"></figure>`).join('');$('galC').textContent=t('galC');}
+ if(D.hero_img){$('hero').style.backgroundImage=`url(${D.hero_img})`}else{$('hero').style.background='linear-gradient(135deg,var(--h1),var(--h2))'}
  $('infoT').textContent=t('infoT');
- $('info').innerHTML=D['info_'+L].map(([a,b])=>`<tr><td><b>${a}</b></td><td>${b}</td></tr>`).join('');
+ $('info').innerHTML=D['info_'+L].map(([a,b])=>`<div class="irow">${icon(a)}<div><b>${a}</b><span>${b}</span></div></div>`).join('');
  $('contactT').textContent=t('contactT'); $('contactP').textContent=t('contactP');
- $('contactBtns').innerHTML=(D.wa?`<a class="btn" href="${D.wa}" target="_blank" rel="noopener">WhatsApp</a>`:'')+`<a class="btn" style="background:var(--h1)" href="tel:${D.phone}">${D.phone_disp}</a>`+(D.email?`<a class="btn alt" style="color:var(--ink);border-color:var(--ink)" href="mailto:${D.email}">Email</a>`:'')+(D.map?`<a class="btn alt" style="color:var(--ink);border-color:var(--ink)" href="${D.map}" target="_blank" rel="noopener">${t('mapL')}</a>`:'');
- $('foot').textContent=t('foot'); if(D.wa){$('wa').href=D.wa}else{$('wa').style.display='none'}
+ $('contactBtns').innerHTML=(D.wa&&D.wa.startsWith('http')?`<a class="btn" href="${D.wa}" target="_blank" rel="noopener">WhatsApp</a>`:'')+(D.phone?`<a class="btn" href="tel:${D.phone}">${D.phone_disp}</a>`:'')+(D.email?`<a class="btn alt" href="mailto:${D.email}">Email</a>`:'')+(D.map?`<a class="btn alt" href="${D.map}" target="_blank" rel="noopener">${t('mapL')}</a>`:'');
+ $('foot').textContent=t('foot');
+ if(D.wa&&D.wa.startsWith('http')){$('wa').href=D.wa;$('wa').style.display=''}else{$('wa').style.display='none'}
+ const lab=L==='ar'?['اتصل','خريطة']:['Call','Map'];
+ $('bar').innerHTML=(D.phone?`<a href="tel:${D.phone}">${lab[0]}</a>`:(D.email?`<a href="mailto:${D.email}">Email</a>`:''))+(D.map?`<a class="o" href="${D.map}" target="_blank" rel="noopener">${lab[1]}</a>`:'');
 }
 $('lang').onclick=()=>{L=L==='ar'?'en':'ar';r()};
 r();
