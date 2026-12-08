@@ -1,3 +1,0 @@
-User-agent: *
-Allow: /
-Sitemap: https://sanantoniosewerrepair.com/sitemap.xml
